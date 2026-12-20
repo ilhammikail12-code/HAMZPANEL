@@ -3,17 +3,17 @@
   function waLink(text){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
 
   var PLANS = [
-    { name: "1 GB", price: "Rp2.000" },
-    { name: "2 GB", price: "Rp3.000" },
-    { name: "3 GB", price: "Rp5.000" },
-    { name: "4 GB", price: "Rp7.000" },
-    { name: "5 GB", price: "Rp8.000" },
-    { name: "6 GB", price: "Rp10.000" },
-    { name: "7 GB", price: "Rp12.000" },
-    { name: "8 GB", price: "Rp15.000" },
-    { name: "9 GB", price: "Rp18.000" },
-    { name: "10 GB", price: "Rp20.000" },
-    { name: "Unlimited", price: "Rp25.000", best: true },
+    { name: "1 GB", price: "Rp5.000" },
+    { name: "2 GB", price: "Rp8.000" },
+    { name: "3 GB", price: "Rp10.000" },
+    { name: "4 GB", price: "Rp13.000" },
+    { name: "5 GB", price: "Rp15.000" },
+    { name: "6 GB", price: "Rp17.000" },
+    { name: "7 GB", price: "Rp20.000" },
+    { name: "8 GB", price: "Rp22.000" },
+    { name: "9 GB", price: "Rp25.000" },
+    { name: "10 GB", price: "Rp27.000" },
+    { name: "Unlimited", price: "Rp30.000", best: true },
   ];
 
   var checkIcon = '<svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>';
