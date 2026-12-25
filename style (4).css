@@ -1,0 +1,88 @@
+:root{--bg:#0d0f0e;--card:#141716;--line:#232927;--text:#ecf1ee;--muted:#8d9893;--em:#10b981;--em-soft:rgba(16,185,129,.1);--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--text);font:400 15px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+h1,h2,.brand{font-family:"Space Grotesk",Inter,sans-serif}
+.wrap{width:100%;max-width:1120px;margin:auto;padding:0 16px}
+
+.nav{position:sticky;top:0;z-index:10;background:rgba(13,15,14,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.12em;font-size:14px}
+.brand b{color:var(--em)}
+.mark{width:10px;height:10px;background:var(--em);transform:rotate(45deg);border-radius:2px}
+.burger{width:40px;height:40px;display:grid;place-content:center;gap:6px}
+.burger span{width:20px;height:1.5px;background:var(--text);transition:transform .25s var(--ease)}
+.burger[aria-expanded=true] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.burger[aria-expanded=true] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+nav{width:100%;display:none;flex-direction:column;padding-bottom:10px}
+nav.open{display:flex}
+nav a{padding:10px 0;color:var(--muted);border-top:1px solid var(--line);transition:color .2s}
+nav a:hover,nav a.on{color:var(--em)}
+
+.tools{display:flex;flex-direction:column;gap:12px;padding:20px 0}
+#search{width:100%;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:11px 18px;outline:none;transition:border-color .2s}
+#search:focus{border-color:var(--em)}
+.filters{display:flex;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;color:var(--muted);transition:.2s}
+.chip.on{background:var(--em-soft);border-color:var(--em);color:var(--em)}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;animation:in .45s var(--ease) both}
+.card:hover{transform:translateY(-4px);border-color:rgba(16,185,129,.55);box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.card h2{font-size:13px;font-weight:500;letter-spacing:.04em;padding:12px;overflow-wrap:anywhere}
+
+.shot{position:relative;aspect-ratio:1/1;overflow:hidden;background:linear-gradient(145deg,#17201d,#0f1211)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;text-align:center;font:500 14px/1.4 "Space Grotesk",sans-serif;letter-spacing:.14em;color:#b9c6c0}
+.ph::before{content:"";width:28px;height:28px;border:1.5px solid var(--em);transform:rotate(45deg);border-radius:6px}
+
+#view{padding:18px 0 56px;animation:in .35s var(--ease)}
+.back{color:var(--muted);padding:6px 0;margin-bottom:12px}
+.back:hover{color:var(--em)}
+.detail{display:grid;gap:22px}
+.detail .shot{border:1px solid var(--line);border-radius:var(--r);align-self:start}
+.tag{display:inline-block;font-size:12px;color:var(--em);background:var(--em-soft);border-radius:999px;padding:3px 12px;margin-right:6px}
+h1{font-size:26px;line-height:1.25;margin:10px 0}
+.desc{color:var(--muted)}
+h3{font-size:14px;font-weight:600;margin:26px 0 10px}
+.price{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px;cursor:pointer;transition:border-color .2s,background .2s}
+.price input{accent-color:var(--em);margin-right:10px}
+.price b{font-weight:600;white-space:nowrap}
+.price:has(input:checked){border-color:var(--em);background:var(--em-soft)}
+.specs{list-style:none;border-top:1px solid var(--line)}
+.specs li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.btn{display:block;width:100%;text-align:center;background:var(--em);color:#04130d;font-weight:600;border:1px solid var(--em);border-radius:12px;padding:13px;margin-top:24px;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.1)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:none;color:var(--em);margin-top:10px}
+.contact{max-width:420px;margin:24px auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+
+.toast{position:fixed;left:50%;bottom:20px;translate:-50% 20px;width:max-content;max-width:calc(100% - 32px);background:var(--card);border:1px solid var(--em);border-radius:12px;padding:10px 16px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.toast.show{opacity:1;translate:-50% 0}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+
+@media(min-width:680px){
+  .wrap{padding:0 24px}
+  .burger{display:none}
+  nav{display:flex;flex-direction:row;width:auto;gap:28px;padding:0}
+  nav a{border:0}
+  .tools{flex-direction:row;justify-content:space-between;align-items:center;padding:28px 0}
+  #search{max-width:360px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .detail{grid-template-columns:1fr 1fr;gap:36px}
+  .detail>.shot{position:sticky;top:84px}
+}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.foot{border-top:1px solid var(--line);padding:28px 0 36px}
+.foot-in{display:grid;gap:24px}
+.foot h3{margin-top:0}
+.foot-in a,.contact-links a{display:block;padding:7px 0;color:var(--muted);transition:color .2s}
+.foot-in a:hover,.contact-links a:hover{color:var(--em)}
+@media(min-width:680px){.foot-in{grid-template-columns:1fr 1fr}}

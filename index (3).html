@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f0e">
+  <meta name="description" content="MAEL DIGITAL — katalog produk digital: APK dan hosting panel.">
+  <title>MAEL DIGITAL — Katalog Produk Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#/" class="brand"><span class="mark" aria-hidden="true"></span>MAEL <b>DIGITAL</b></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      <nav id="menu">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/products" data-nav="products">Products</a>
+        <a href="#/produk/panel-pterodactyl" data-nav="panel">Panel</a>
+        <a href="#/contact" data-nav="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="catalog">
+      <div class="tools">
+        <input type="search" id="search" placeholder="Cari produk…" aria-label="Cari nama produk" autocomplete="off">
+        <div class="filters" role="group" aria-label="Filter kategori">
+          <button class="chip on" data-cat="Semua">Semua</button>
+          <button class="chip" data-cat="APK">APK</button>
+          <button class="chip" data-cat="Hosting">Hosting</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>Produk tidak ditemukan.</p>
+    </section>
+    <section id="view" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <h3>Channel</h3>
+        <a href="https://whatsapp.com/channel/0029Vb8gbCaHFxPBCmU7h03o" target="_blank" rel="noopener">Channel WhatsApp</a>
+        <a href="https://whatsapp.com/channel/0029Vb7rFYD5Ejy45AXEeR2M" target="_blank" rel="noopener">Channel Testimoni</a>
+        <a href="https://t.me/AboutMaell" target="_blank" rel="noopener">Channel Telegram</a>
+      </div>
+      <div>
+        <h3>Contact Owner</h3>
+        <a href="https://wa.me/6285857440674?text=Halo%20Admin%20MAEL%20HOSTING%2C%20saya%20mau%20order%20apk" target="_blank" rel="noopener">WhatsApp Owner</a>
+        <a href="https://t.me/MaelST" target="_blank" rel="noopener">Telegram Owner</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
