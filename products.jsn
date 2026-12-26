@@ -12,24 +12,24 @@ window.PRODUCTS = [
     category: "APK",
     image: "assets/products/obsidian-xvoid.jpg",
     note: "SENDER GLOBAL ON DI ROLE VIP,TK",
-    description: "
-📋 MENU BUG XVOID
-│ ✦ 1. Bebas spam
-│ ✦ 2. Forceclose hard 
-│ ✦ 3. Lock chatXblank
-│ ✦ 4. Freeze delay invis
+    description:[
+      ["Bebas spam"],
+      ["Forceclose hard"],
+      ["Lock chatXblank"],
+      ["Freeze delay invis"],
 │ ✦ 5. Freeze stuck logo
 │ ✦ 6. Freeze chat
 │ ✦ 7. Hard combo 
 │ ✦ 8. Hard lock
 │ ✦ 9. Band Gb 
 │ ✦ 10. Band GB V2",
-    roles: [│ ✦ Member : 9K
-│ ✦ Reseller : 19K
-│ ✦ Admin : 39K
-│ ✦ VIP : 70K
-│ ✦ MODERATOR : 100K]
-  },
+    roles:[
+["Member", "9K"],
+["Reseller", "19K"],
+["Admin", "39K"],
+["VIP", "70K"],
+["MODERATOR", "100K]"
+  ],
   {
     id: "apollo-immortal",
     name: "APOLLO IMMORTAL",
